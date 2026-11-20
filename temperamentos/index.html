@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Os quatro temperamentos</title>
+<script>
+  // Opens the visitor's last language, or the default one (config/site.ts: defaultLocale).
+  (function () {
+    var lang = "pt";
+    try { var saved = localStorage.getItem("preferred-locale"); if (saved === "pt" || saved === "en") lang = saved; } catch (e) {}
+    location.replace(location.pathname.replace(/\/?(index\.html)?$/, "/") + lang + "/");
+  })();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=pt/"></noscript>
+</head>
+<body style="background:#f8faf8;font-family:system-ui,sans-serif;color:#243e3b">
+<p style="padding:24px"><a href="pt/">Português</a><br><a href="en/">English</a></p>
+</body>
+</html>
